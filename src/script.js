@@ -1,56 +1,66 @@
 const projectDetails = {
-  studysnap: {
+  glcoding: {
     index: "01",
-    category: "AI / EDTECH",
-    title: "StudySnap AI",
-    summary: "An educational web application built for laptops that transforms static school and Geography study notes into Instagram Reels-style vertical short-form video lessons.",
-    status: "Active development · prototyped from StudyTok AI Studio",
-    problem: "Reading long walls of static textbook notes makes revision slow and easy to zone out on. StudySnap reframes the same material as short, visual, active learning moments.",
+    category: "EDUCATION",
+    title: "Gl Coding Class Website",
+    summary: "Created a professional website for GL Coding Classes featuring course listings, enrollment options, and responsive design for online coding education.",
+    status: "Original portfolio project",
     features: [
-      "A vertical short-form lesson feed modeled after Reels and TikTok for fast-paced revision.",
-      "A kinetic typography engine that animates key definitions and concepts dynamically.",
-      "Inline concept illustrations rendered with the HTML5 Canvas API.",
-      "Voiceover narration support paired with end-of-card flash quizzes for active recall."
+      "Course listings for online coding education.",
+      "Enrollment options for prospective students.",
+      "Responsive design for the website."
     ],
-    highlight: "Each lesson moves from a quick visual hook to a compact explanation, then gives the learner a question to retrieve the idea before moving on.",
-    stack: ["HTML5", "CSS3", "Vanilla JavaScript", "Canvas API", "Web Speech API"],
-    links: []
+    highlight: "The original portfolio entry describes a professional website centered on coding classes and enrollment.",
+    stack: [],
+    links: [{ label: "View Project", href: "404.html" }]
   },
-  rsvp: {
+  restaurant: {
     index: "02",
-    category: "TOOLS & EVENTS",
-    title: "Black & Gold Event RSVP",
-    summary: "A bespoke, mobile-friendly interactive RSVP web application designed for a family milestone celebration, with responses syncing to a spreadsheet.",
-    status: "Built & deployed",
-    problem: "Tracking guest lists, responses, and celebration details over group chats gets messy fast. The invitation needed a single, polished place for guests to find the details and respond.",
+    category: "RESTAURANT",
+    title: "A Restaurant Website",
+    summary: "Created a professional website for Indian Binger restaurant featuring menu displays and location info with a modern, responsive design.",
+    status: "Original portfolio project",
     features: [
-      "A luxury black-and-gold responsive interface crafted for effortless phone and desktop use.",
-      "A zero-backend live database integration connecting directly to Google Sheets via Google Apps Script.",
-      "Instant submission confirmation states and clean form validation.",
-      "A simple, shareable experience deployed as a single link."
+      "Menu displays for Indian Binger.",
+      "Restaurant location information.",
+      "A modern, responsive design."
     ],
-    highlight: "The front end sends validated guest responses to an Apps Script endpoint, which writes the RSVP data into a Google Sheet for the event host.",
-    stack: ["HTML5", "CSS3", "JavaScript", "Google Apps Script", "Google Sheets API"],
+    highlight: "The original description focuses on helping visitors browse the menu and find the restaurant.",
+    stack: [],
     links: [
-      { label: "Source code", href: "https://github.com/singheedarsh/Prerna-Birthday" }
+      { label: "View Project", href: "https://singheedarsh.github.io/Indian-Binger/", external: true }
     ]
   },
-  wellness: {
+  portfolio: {
     index: "03",
-    category: "WEB APPS",
-    title: "Cyber-Minimalist Wellness & Journaling",
-    summary: "A single-file, cross-device journaling and daily wellness dashboard featuring stylus freehand drawing, habit tracking, and mood logging.",
-    status: "Completed build",
-    problem: "Most journaling apps split habits, moods, reading logs, and sketching across four separate paid apps. This concept brings those everyday reflections together in one portable space.",
+    category: "PERSONAL",
+    title: "Portfolio Website",
+    summary: "This very website! Built with HTML, CSS, and JavaScript. Features smooth animations and responsive design.",
+    status: "Original portfolio project",
     features: [
-      "A stylus-friendly HTML5 Canvas freehand drawing pad for quick sketches and handwritten notes.",
-      "A daily habit tracker with clear visual completion feedback.",
-      "Mood and screen-time logging paired with a personal bookshelf tracker.",
-      "A cloud-sync architecture designed inside a portable single-file web app."
+      "Built with HTML, CSS, and JavaScript.",
+      "Smooth animations.",
+      "Responsive design."
     ],
-    highlight: "The interface groups small daily check-ins—write, sketch, track, reflect—into one dashboard, with local-first storage and a designed path to cloud sync.",
-    stack: ["Single-file HTML / CSS / JS", "Canvas API", "LocalStorage", "Cloud sync architecture"],
-    links: []
+    highlight: "The original description calls out this portfolio itself, its web stack, animations, and responsive design.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    links: [{ label: "View Project", href: "#" }]
+  },
+  cricket: {
+    index: "04",
+    category: "SPORTS",
+    title: "Cricket Website",
+    summary: "Developed an interactive cricket website featuring live scoreboards, player profiles, match schedules, and responsive scorecards. Includes team pages and recent match highlights",
+    status: "Original portfolio project",
+    features: [
+      "Live scoreboards and match schedules.",
+      "Player profiles and team pages.",
+      "Responsive scorecards.",
+      "Recent match highlights."
+    ],
+    highlight: "The original entry brings live match information, teams, players, and recent highlights together in one cricket website.",
+    stack: [],
+    links: [{ label: "View Project", href: "404.html" }]
   }
 };
 
@@ -63,9 +73,13 @@ let dialogTrigger = null;
 function renderProject(project) {
   const featureItems = project.features.map((feature) => `<li>${feature}</li>`).join("");
   const stackItems = project.stack.map((item) => `<span>${item}</span>`).join("");
-  const projectLinks = project.links.length
-    ? project.links.map((link) => `<a class="dialog-link" href="${link.href}" target="_blank" rel="noreferrer">${link.label}<span aria-hidden="true">↗</span></a>`).join("")
-    : '<span class="dialog-unavailable">No verified live preview or source link is published yet.</span>';
+  const projectLinks = project.links.map((link) => {
+    const externalAttributes = link.external ? ' target="_blank" rel="noreferrer"' : "";
+    return `<a class="dialog-link" href="${link.href}"${externalAttributes}>${link.label}<span aria-hidden="true">↗</span></a>`;
+  }).join("");
+  const stackContent = project.stack.length
+    ? `<div class="dialog-tags">${stackItems}</div>`
+    : "<p>The original portfolio entry did not list a technology stack.</p>";
 
   dialogContent.innerHTML = `
     <span class="dialog-project-category">${project.category}</span>
@@ -73,20 +87,20 @@ function renderProject(project) {
     <p class="dialog-summary">${project.summary}</p>
     <span class="dialog-status"><i></i>${project.status}</span>
     <section class="dialog-section" aria-labelledby="dialog-problem-title">
-      <h3 id="dialog-problem-title">The problem</h3>
-      <p>${project.problem}</p>
+      <h3 id="dialog-problem-title">Original project description</h3>
+      <p>${project.summary}</p>
     </section>
     <section class="dialog-section" aria-labelledby="dialog-features-title">
-      <h3 id="dialog-features-title">What it does</h3>
+      <h3 id="dialog-features-title">Project details</h3>
       <ul class="dialog-feature-list">${featureItems}</ul>
     </section>
     <section class="dialog-section" aria-labelledby="dialog-highlights-title">
-      <h3 id="dialog-highlights-title">How it works</h3>
+      <h3 id="dialog-highlights-title">Project note</h3>
       <p>${project.highlight}</p>
     </section>
     <section class="dialog-section" aria-labelledby="dialog-stack-title">
       <h3 id="dialog-stack-title">Stack &amp; architecture</h3>
-      <div class="dialog-tags">${stackItems}</div>
+      ${stackContent}
     </section>
     <div class="dialog-links" aria-label="Project links">${projectLinks}</div>`;
 }
