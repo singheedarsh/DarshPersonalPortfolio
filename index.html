@@ -1,341 +1,298 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Darsh Singhee - Young Coder</title>
-  <meta name="google-site-verification" content="S7gAPCpa16u_kSABic8wtT1qmdPBFNmnsVxgGakbXzI" />
-  <link rel="stylesheet" href="src/styles.css" />
-  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-<script>
-  emailjs.init("YOUR_PUBLIC_KEY"); 
-</script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="description" content="Darsh Singhee — student developer building thoughtful web apps, AI study tools, and clean digital experiences." />
+    <meta name="google-site-verification" content="S7gAPCpa16u_kSABic8wtT1qmdPBFNmnsVxgGakbXzI" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23111114'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='24' font-weight='700' fill='%2322d3ee'%3EDS%3C/text%3E%3C/svg%3E" />
+    <title>Darsh Singhee — Student Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles.css" />
+    <script src="src/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-</head>
-<body>
-  <!-- HERO SECTION -->
-  <section id="hero" class="hero">
-    <div class="floating-shapes">
-      <div class="shape shape-1"></div>
-      <div class="shape shape-2"></div>
-      <div class="shape shape-3"></div>
-      <div class="shape shape-4"></div>
-      <div class="shape shape-5"></div>
-    </div>
-
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-icon-wrapper">
-          <div class="icon-glow"></div>
-          <svg class="hero-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="16 18 22 12 16 6"></polyline>
-            <polyline points="8 6 2 12 8 18"></polyline>
-          </svg>
-        </div>
-        
-
-
-        <h1 class="hero-title">Hi, I'm <span class="text-gradient">Darsh Singhee</span></h1>
-
-        <h2 class="hero-subtitle">A Young Coder</h2>
-
-        <p class="hero-description">
-          12-year-old student passionate about coding, building websites, and creating awesome apps.
-          I love turning ideas into reality with code!
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary glow-button">
-            <span class="btn-icon">✨</span>
-            View My Work
-          </a>
-          <a href="#contact" class="btn btn-secondary">Contact Me</a>
-        </div>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="nav-mark" href="#home" aria-label="Darsh Singhee, home"><span>DS</span></a>
+      <div class="nav-links">
+        <a class="nav-link is-active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#tech">Tech</a>
       </div>
-    </div>
+      <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </nav>
 
-    <div class="scroll-arrow">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <polyline points="12 5 19 12 12 19"></polyline>
-      </svg>
-    </div>
-  </section>
-
-  <!-- ABOUT SECTION -->
-  <section id="about" class="about">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
-        <p class="section-subtitle">A young developer with big dreams and endless curiosity</p>
-      </div>
-
-      <div class="about-image-container">
-        <img src="src/D_processed.jpeg" alt="Darsh Singhee" class="about-image" />
-      </div>
-
-      <div class="about-grid">
-        <div class="about-card" data-index="0">
-          <div class="card-inner">
-            <div class="card-icon-bg">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
+    <main id="main">
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="page-container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="live-badge"><span class="status-dot"></span> Based in Ireland <span class="badge-divider">·</span> Building web apps</p>
+            <p class="eyebrow">Student developer · Curious by default</p>
+            <h1 id="hero-title">Hi, I’m<br /><span class="hero-name">Darsh Singhee.</span></h1>
+            <p class="hero-description">Student developer designing interactive web applications, AI study tools, and clean digital experiences.</p>
+            <ul class="quick-stack" aria-label="Current focus">
+              <li>HTML / CSS / JS</li>
+              <li>Python &amp; pandas</li>
+              <li>Single-file web apps</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+              <a class="button button-secondary" href="https://github.com/singheedarsh" target="_blank" rel="noreferrer">GitHub <span class="mono">@singheedarsh</span> <span aria-hidden="true">↗</span></a>
             </div>
-            <h3 class="card-title">How I started</h3>
-            <p class="card-description">I discovered my passion for coding at a young age and fell in love with creating things through code.</p>
+            <p class="hero-footnote"><span class="mono">01 / 04</span> Turning small ideas into useful things.</p>
+          </div>
+
+          <div class="portrait-wrap reveal" style="--reveal-delay: 120ms">
+            <div class="portrait-orbit orbit-one" aria-hidden="true"></div>
+            <div class="portrait-orbit orbit-two" aria-hidden="true"></div>
+            <figure class="portrait-card spotlight-card">
+              <img src="src/D_processed.jpeg" alt="Portrait of Darsh Singhee" fetchpriority="high" />
+              <figcaption><span class="caption-dot"></span><span>Darsh <span class="caption-separator">/</span> Ireland</span><span class="mono">ONLINE</span></figcaption>
+            </figure>
+            <p class="portrait-note mono">DESIGNING · BUILDING · LEARNING</p>
           </div>
         </div>
+        <a class="scroll-cue mono" href="#about"><span>SCROLL TO EXPLORE</span><span aria-hidden="true">↓</span></a>
+      </section>
 
-        <div class="about-card" data-index="1">
-          <div class="card-inner">
-            <div class="card-icon-bg">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="1"></circle>
-                <path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"></path>
-                <path d="M12 7v5l3 3"></path>
-              </svg>
+      <section class="section-shell" id="about" aria-labelledby="about-title">
+        <div class="page-container">
+          <header class="section-heading reveal">
+            <p class="eyebrow">A little context</p>
+            <h2 id="about-title">Curiosity, <span class="text-gradient">in practice.</span></h2>
+            <p>Building is how I learn: start with a question, make a thing, then make it better.</p>
+          </header>
+
+          <div class="about-grid">
+            <article class="bento-card about-story spotlight-card reveal">
+              <span class="card-index mono">01 — THE START</span>
+              <div class="card-symbol symbol-cyan" aria-hidden="true">&lt;/&gt;</div>
+              <h3>How I started</h3>
+              <p>I discovered coding early and fell in love with turning ideas into real, working products straight in the browser. Every project is a chance to learn something new and make an idea tangible.</p>
+              <span class="card-foot mono">IDEAS → INTERFACES → IMPACT</span>
+            </article>
+            <article class="bento-card about-story spotlight-card reveal" style="--reveal-delay: 70ms">
+              <span class="card-index mono">02 — THE BALANCE</span>
+              <div class="card-symbol symbol-violet" aria-hidden="true">◷</div>
+              <h3>Life &amp; balance</h3>
+              <p>School, coding, and exploring new tech all share the same space. I enjoy finding creative ways to use technology to solve the small, real problems around me.</p>
+              <span class="card-foot mono">STAY CURIOUS, STAY GROUNDED</span>
+            </article>
+            <article class="bento-card about-stack spotlight-card reveal" style="--reveal-delay: 120ms">
+              <span class="card-index mono">03 — THE TOOLKIT</span>
+              <h3>Core stack &amp; tools</h3>
+              <p class="card-intro">The tools I reach for to shape and ship an idea.</p>
+              <ul class="tag-list" aria-label="Core technologies">
+                <li><span class="tag-dot cyan"></span>HTML5</li>
+                <li><span class="tag-dot blue"></span>CSS3</li>
+                <li><span class="tag-dot gold"></span>JavaScript (ES6+)</li>
+                <li><span class="tag-dot yellow"></span>Python</li>
+                <li><span class="tag-dot violet"></span>pandas</li>
+                <li><span class="tag-dot green"></span>Google Apps Script</li>
+                <li><span class="tag-dot gray"></span>GitHub Pages</li>
+                <li><span class="tag-dot pink"></span>UI/UX Design</li>
+              </ul>
+            </article>
+            <article class="bento-card about-hobbies spotlight-card reveal" style="--reveal-delay: 180ms">
+              <span class="card-index mono">04 — OFF THE KEYBOARD</span>
+              <h3>Good energy, elsewhere.</h3>
+              <p class="card-intro">A few things that keep me moving and thinking.</p>
+              <ul class="hobby-list">
+                <li>🏏 Cricket <span>Club</span></li>
+                <li>🏸 Badminton</li>
+                <li>🏓 Table tennis</li>
+                <li>🎯 Darts</li>
+                <li>🎮 Gaming</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="page-container">
+          <header class="section-heading project-heading reveal">
+            <div>
+              <p class="eyebrow">Selected explorations <span class="heading-mark">✳</span></p>
+              <h2 id="projects-title">Ideas, made <span class="text-gradient">tangible.</span></h2>
             </div>
-            <h3 class="card-title">My Life</h3>
-            <p class="card-description">I balance school, coding, and fun. I love learning new technologies and exploring creative ways to solve problems.</p>
-          </div>
-        </div>
+            <p>Small, purposeful products shaped around the way people learn, plan, and reflect.</p>
+          </header>
 
-        <div class="about-card" data-index="2">
-          <div class="card-inner">
-            <div class="card-icon-bg">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
-              </svg>
+          <div class="project-toolbar reveal">
+            <p class="mono"><span class="toolbar-dot"></span> PROJECT INDEX <span class="toolbar-count">— 04</span></p>
+            <div class="filter-list" role="group" aria-label="Filter projects">
+              <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true">All <span>04</span></button>
+              <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web apps</button>
+              <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI / EdTech</button>
+              <button class="filter-button" type="button" data-filter="tools" aria-pressed="false">Tools &amp; events</button>
             </div>
-            <h3 class="card-title">Hobbies</h3>
-            <p class="card-description">I enjoy gaming, sports and (obviously) coding, I play badminton, table tennis and cricket for clubs.</p>
           </div>
-        </div>
 
-        <div class="about-card" data-index="3">
-          <div class="card-inner">
-            <div class="card-icon-bg">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-              </svg>
-            </div>
-            <h3 class="card-title">Coding</h3>
-            <p class="card-description">I put my heart into every project, from simple apps to full websites. Every project is an opportunity to learn and grow.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="about-gallery">
-      <img src="src/picofme.jpeg" class="gallery-img">
-      <img src="src/WhatsApp Image 2025-12-04 at 19.33.01_5cbc832a.jpg" class="gallery-img">
-      <img src="src/WhatsApp Image 2025-11-24 at 23.10.41_5f59d701.jpg" class="gallery-img">
-  </div>
-
-  </section>
-
-  <!-- PROJECTS SECTION -->
-  <section id="projects" class="projects">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">My <span class="text-gradient">Projects</span></h2>
-        <p class="section-subtitle">Check out some of the cool things I've built</p>
-      </div>
-
-      <div class="projects-grid">
-        <div class="project-card" data-index="0">
-          <div class="project-header calculator"></div>
-          <div class="project-content">
-            <h3 class="project-title">Gl Coding Class Website</h3>
-            <p class="project-description">Created a professional website for GL Coding Classes featuring course listings, enrollment options, and responsive design for online coding education.</p>
-            <a href="404.html" class="project-link">
-              View Project
-              <span class="link-icon">→</span>
-            </a>
-          </div> 
-          <div class="project-glow"></div>
-        </div>
-
-        <div class="project-card" data-index="1">
-          <div class="project-header scissors"></div>
-          <div class="project-content">
-            <h3 class="project-title">A Restaurant Website</h3>
-            <p class="project-description">Created a professional website for Indian Binger restaurant featuring menu displays and location info with a modern, responsive design.</p>
-            <a href="https://singheedarsh.github.io/Indian-Binger/" class="project-link">
-              View Project
-              <span class="link-icon">→</span>
-            </a>
-          </div>
-          <div class="project-glow"></div>
-        </div>
-
-        <div class="project-card" data-index="2">
-          <div class="project-header portfolio"></div>
-          <div class="project-content">
-            <h3 class="project-title">Portfolio Website</h3>
-            <p class="project-description">This very website! Built with HTML, CSS, and JavaScript. Features smooth animations and responsive design.</p>
-            <a href="#" class="project-link">
-              View Project
-              <span class="link-icon">→</span>
-            </a>
-          </div>
-          <div class="project-glow"></div>
-        </div>
-
-        <div class="project-card" data-index="3">
-          <div class="project-header password"></div>
-          <div class="project-content">
-            <h3 class="project-title">Cricket Website</h3>
-            <p class="project-description">Developed an interactive cricket website featuring live scoreboards, player profiles, match schedules, and responsive scorecards. Includes team pages and recent match highlights</p>
-            <a href="404.html" class="project-link">
-              View Project
-              <span class="link-icon">→</span>
-            </a>
-          </div>
-          <div class="project-glow"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS SECTION -->
-  <section id="skills" class="skills">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">My <span class="text-gradient">Skills</span></h2>
-        <p class="section-subtitle">Technologies and tools I work with</p>
-      </div>
-
-      <div class="skills-grid">
-         <div class="skill-badge" data-skill="JavaScript" data-level="80">
-          <div class="skill-percentage">80%</div>
-          <div class="skill-name">HTML</div>
-         
-        </div>
-
-        <div class="skill-badge" data-skill="CSS" data-level="85">
-          <div class="skill-percentage">85%</div>
-          <div class="skill-name">CSS</div>
-      
-        </div>
-
-        <div class="skill-badge" data-skill="JavaScript" data-level="80">
-          <div class="skill-percentage">80%</div>
-          <div class="skill-name">JavaScript</div>
-         
-        </div>
-
-        <div class="skill-badge" data-skill="Canva" data-level="75">
-          <div class="skill-percentage">75%</div>
-          <div class="skill-name">Canva</div>
-         
-        </div>
-
-        <div class="skill-badge" data-skill="React" data-level="80">
-          <div class="skill-percentage">80%</div>
-          <div class="skill-name">Python</div>
-        
-        </div>
-
-        <div class="skill-badge" data-skill="Tailwind CSS" data-level="85">
-          <div class="skill-percentage">85%</div>
-          <div class="skill-name">Logo Design</div>
-        
-        </div>
-
-        <div class="skill-badge" data-skill="Git" data-level="70">
-          <div class="skill-percentage">70%</div>
-          <div class="skill-name">GitHub</div>
-    
-        </div>
-
-        <div class="skill-badge" data-skill="Responsive" data-level="85">
-          <div class="skill-percentage">85%</div>
-          <div class="skill-name">Responsive Design</div>
-         
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT SECTION -->
-  <section id="contact" class="contact">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
-        <p class="section-subtitle">Have a project in mind or just want to say hi? Drop me a message!</p>
-      </div>
-      <p class="contact-info">
-  
-  📧 Email: <strong>singhee.darsh@gmail.com</strong>
-</p>
-
-
-      <div class="contact-wrapper">
-        <div class="contact-form-container">
-          <form class="contact-form" id="contactForm">
-            <div class="form-group">
-              <label for="name" class="form-label">Your Name</label>
-              <input type="text" id="name" name="name" class="form-input" placeholder="Enter your name" required>
-            </div>
-
-            <div class="form-group">
-              <label for="email" class="form-label">Your Email</label>
-              <div class="form-input-wrapper">
-                <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-                <input type="email" id="email" name="email" class="form-input" placeholder="your.email@example.com" required>
+          <div class="projects-grid" id="project-grid">
+            <article class="project-card spotlight-card reveal" data-category="ai" data-project="studysnap">
+              <div class="project-preview preview-study" aria-hidden="true">
+                <div class="preview-window-bar"><span></span><span></span><span></span><i>STUDYSNAP / FIELD NOTES</i></div>
+                <div class="study-phone">
+                  <div class="phone-top"><span>9:41</span><span>•••</span></div>
+                  <div class="reel-topline"><span>GEOGRAPHY · 01</span><span class="reel-live">● LIVE LESSON</span></div>
+                  <div class="reel-art">
+                    <span class="art-kicker">EARTH SYSTEMS</span>
+                    <strong>How do<br />plates <em>move?</em></strong>
+                    <span class="art-caption">A 40-second field guide</span>
+                    <svg viewBox="0 0 180 72" role="presentation">
+                      <path d="M8 48C35 39 42 21 70 29s31 24 52 13 32-19 50-11" fill="none" stroke="#62e1e9" stroke-width="2" />
+                      <path d="M18 62h145" stroke="#555568" stroke-width="1" stroke-dasharray="3 5" />
+                      <path d="m66 24 5 5-6 2m56 8-5 5 7 1" fill="none" stroke="#f59e0b" stroke-width="2" />
+                    </svg>
+                  </div>
+                  <div class="reel-progress"><span></span></div>
+                  <div class="reel-footer"><span>Quick check</span><b>What causes a plate to shift? <i>↗</i></b></div>
+                </div>
+                <div class="preview-side-note mono">LESSON 001<br /><span>MOVE · SEE · REMEMBER</span></div>
               </div>
-            </div>
-
-            <div class="form-group">
-              <label for="message" class="form-label">Your Message</label>
-              <div class="form-textarea-wrapper">
-                <svg class="form-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                </svg>
-                <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project or just say hi!" rows="5" required></textarea>
+              <div class="project-body">
+                <div class="project-meta"><span class="project-category ai-category">AI / EDTECH</span><span class="project-status"><i></i> ACTIVE DEVELOPMENT</span></div>
+                <h3>StudySnap AI</h3>
+                <p>Turns static school and Geography notes into short, energetic video-style lessons designed for laptop revision.</p>
+                <div class="project-bottom"><span class="mono">CANVAS · SPEECH · WEB</span><button class="text-link" type="button" data-open-project="studysnap">View case study <span aria-hidden="true">↗</span></button></div>
               </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="tools" data-project="rsvp" style="--reveal-delay: 80ms">
+              <div class="project-preview preview-rsvp" aria-hidden="true">
+                <div class="rsvp-glow"></div>
+                <div class="invite-card">
+                  <span class="invite-overline mono">AN EVENING TO REMEMBER</span>
+                  <span class="invite-rule"></span>
+                  <span class="invite-script">you’re invited</span>
+                  <strong>FORTY<br /><span>&amp; FABULOUS</span></strong>
+                  <span class="invite-details">A celebration of life &amp; the people we love</span>
+                  <span class="invite-seal"><svg viewBox="0 0 32 32"><path d="m8 16 5 5L24 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+                  <span class="invite-rsvp mono">RSVP RECEIVED</span>
+                </div>
+                <span class="rsvp-corner mono">01 — 01<br />GUEST RSVP</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span class="project-category tools-category">TOOLS &amp; EVENTS</span><span class="project-status"><i class="gold-dot"></i> BUILT &amp; DEPLOYED</span></div>
+                <h3>Black &amp; Gold Event RSVP</h3>
+                <p>A bespoke, mobile-friendly invitation and RSVP experience with responses synced directly to a spreadsheet.</p>
+                <div class="project-bottom"><span class="mono">APPS SCRIPT · SHEETS</span><button class="text-link" type="button" data-open-project="rsvp">View case study <span aria-hidden="true">↗</span></button></div>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal" data-category="web" data-project="wellness" style="--reveal-delay: 160ms">
+              <div class="project-preview preview-wellness" aria-hidden="true">
+                <div class="wellness-window">
+                  <div class="wellness-sidebar"><span class="wellness-logo">◈</span><span>⌂</span><span>▤</span><span>◷</span><span>⚙</span><b>DS</b></div>
+                  <div class="wellness-main">
+                    <div class="wellness-top"><span>MONDAY, 12 MAY</span><span class="wellness-avatar">D</span></div>
+                    <div class="wellness-greeting">A little space<br /><strong>for yourself.</strong></div>
+                    <div class="wellness-streak"><div><span class="mini-label">YOUR STREAK</span><strong>06 <small>days</small></strong></div><div class="streak-bars"><i></i><i></i><i></i><i></i><i></i><i class="today"></i><i></i></div></div>
+                    <div class="wellness-lower">
+                      <div class="mood-box"><span class="mini-label">HOW ARE YOU?</span><div class="mood-dots"><b></b><b></b><b class="selected"></b><b></b><b></b></div><span class="mood-note">A bit more like me.</span></div>
+                      <div class="sketch-box"><span class="mini-label">A QUICK DOODLE</span><svg viewBox="0 0 100 48"><path d="M4 35c14-30 20 20 35-8s18 13 30-7 12 20 28-10" fill="none" stroke="#58d8d1" stroke-width="2" stroke-linecap="round" /></svg></div>
+                    </div>
+                  </div>
+                </div>
+                <span class="wellness-label mono">DAYBOOK / 014</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span class="project-category web-category">WEB APPS</span><span class="project-status"><i></i> COMPLETED BUILD</span></div>
+                <h3>Cyber-Minimalist Wellness</h3>
+                <p>A single-file journal for habit streaks, mood notes, screen time, reading, and quick sketches in one calm space.</p>
+                <div class="project-bottom"><span class="mono">CANVAS · LOCAL STORAGE</span><button class="text-link" type="button" data-open-project="wellness">View case study <span aria-hidden="true">↗</span></button></div>
+              </div>
+            </article>
+
+            <article class="project-card spotlight-card reveal project-more" data-category="tools" data-project="experiments" style="--reveal-delay: 240ms">
+              <div class="experiments-preview" aria-hidden="true">
+                <div class="experiment-tile flash-tile"><span class="mono">RECALL / 01</span><strong>Can you<br /><em>remember?</em></strong><span class="recall-line"></span><small>ACTIVE RECALL</small></div>
+                <div class="experiment-tile desk-tile"><div class="desk-drawing"><span></span><i></i><b></b></div><span class="mono">STRUCTURE / 02</span><strong>Made to fit.<br />Built to last.</strong><small>LASER-PRINTED DESIGN</small></div>
+                <span class="experiment-plus">+</span>
+              </div>
+              <div class="project-body">
+                <div class="project-meta"><span class="project-category tools-category">TOOLS &amp; EXPERIMENTS</span><span class="project-status"><i class="gray-dot"></i> ALWAYS EXPLORING</span></div>
+                <h3>More experiments</h3>
+                <p>Two small explorations in learning and making: a flashcard prototype and a laser-printed desk/bed structural design.</p>
+                <div class="experiment-links"><span><i></i> Active-Recall Flashcard Prototype</span><span><i></i> Laser-Printed Desk / Bed Design</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="previous-work reveal">
+            <span class="mono">ALSO IN THE WILD</span>
+            <p>Indian Binger — restaurant website</p>
+            <a href="https://singheedarsh.github.io/Indian-Binger/" target="_blank" rel="noreferrer">Visit project <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell tech-section" id="tech" aria-labelledby="tech-title">
+        <div class="page-container tech-layout">
+          <div class="tech-copy reveal">
+            <p class="eyebrow">Simple tools, considered details</p>
+            <h2 id="tech-title">The web is my <span class="text-gradient">workbench.</span></h2>
+            <p>I like starting with the essentials: a clear idea, an interface that feels right, and code that is easy to understand and share.</p>
+          </div>
+          <div class="tech-console bento-card spotlight-card reveal" style="--reveal-delay: 120ms">
+            <div class="console-top"><span class="mono">DARSH / TOOLKIT</span><span class="console-lights"><i></i><i></i><i></i></span></div>
+            <div class="console-line"><span class="console-number">01</span><code><b>const</b> interface = [<em>'HTML'</em>, <em>'CSS'</em>, <em>'JavaScript'</em>];</code></div>
+            <div class="console-line"><span class="console-number">02</span><code><b>const</b> ideas = <i>'always in progress';</i></code></div>
+            <div class="console-line"><span class="console-number">03</span><code><b>build</b>(ideas, curiosity);<span class="cursor" aria-hidden="true"></span></code></div>
+            <div class="console-bottom"><span class="status-dot"></span> READY TO MAKE SOMETHING</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="page-container">
+          <div class="contact-card spotlight-card reveal">
+            <div class="contact-orb" aria-hidden="true"></div>
+            <p class="eyebrow">The next good idea starts somewhere</p>
+            <h2 id="contact-title">Let’s make<br /><span class="text-gradient">something useful.</span></h2>
+            <p>Have an idea, a question, or just want to say hi? I’d love to hear from you.</p>
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:singhee.darsh@gmail.com">Email Darsh <span aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="https://github.com/singheedarsh" target="_blank" rel="noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a>
             </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
-            <button type="submit" class="btn btn-primary glow-button btn-full">
-              <span class="btn-icon">➤</span>
-              Send Message
-            </button>
-          </form>
+    <footer class="site-footer">
+      <div class="page-container footer-layout">
+        <div class="terminal-card">
+          <span class="terminal-prompt mono">$ status --current</span>
+          <span class="terminal-output"><i class="status-dot"></i> Building cool web apps in Ireland</span>
+        </div>
+        <div class="footer-bottom">
+          <a class="footer-brand" href="#home"><span>DS</span> Darsh Singhee</a>
+          <p>© 2026 Darsh Singhee. Crafted with HTML, CSS &amp; JS.</p>
+          <div class="footer-links">
+            <a href="mailto:singhee.darsh@gmail.com">Email</a>
+            <a href="https://github.com/singheedarsh" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </footer>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="16 18 22 12 16 6"></polyline>
-            <polyline points="8 6 2 12 8 18"></polyline>
-          </svg>
-          <span class="footer-text">Darsh Singhee</span>
+    <dialog class="case-study-dialog" id="case-study" aria-labelledby="case-study-title">
+      <div class="dialog-panel">
+        <div class="dialog-topbar">
+          <span class="mono"><i class="dialog-live-dot"></i> PROJECT NOTES / <span id="dialog-index">01</span></span>
+          <button class="dialog-close" type="button" data-close-dialog aria-label="Close case study">×</button>
         </div>
-
-        <p class="footer-subtitle">
-          <p class="footer-contact">📧 singhee.darsh@gmail.com</p>
-
-          Made with <svg class="heart-icon" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-          </svg> by a 12-year-old coder
-        </p>
-
-        <p class="footer-year" id="yearFooter">2025 - Keep Learning, Keep Building</p>
+        <div class="dialog-content" id="dialog-content"></div>
       </div>
-    </div>
-  </footer>
-
-  <script type="module" src="src/script.js"></script>
-</body>
+    </dialog>
+  </body>
 </html>
