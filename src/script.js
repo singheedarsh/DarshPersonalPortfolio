@@ -115,6 +115,40 @@ const dialogIndex = document.querySelector("#dialog-index");
 const closeDialogButton = document.querySelector("[data-close-dialog]");
 let dialogTrigger = null;
 
+const typewriter = document.querySelector("[data-typewriter]");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (typewriter && !reducedMotion) {
+  const phrases = ["web apps", "study tools", "useful little tools"];
+  let phraseIndex = 0;
+  let characterIndex = phrases[0].length;
+  let deleting = true;
+
+  function typeNextCharacter() {
+    const phrase = phrases[phraseIndex];
+
+    if (deleting) {
+      characterIndex -= 1;
+      typewriter.textContent = phrase.slice(0, characterIndex);
+      if (characterIndex === 0) {
+        deleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+      }
+    } else {
+      characterIndex += 1;
+      typewriter.textContent = phrases[phraseIndex].slice(0, characterIndex);
+      if (characterIndex === phrases[phraseIndex].length) deleting = true;
+    }
+
+    const delay = deleting
+      ? characterIndex === phrase.length ? 1500 : 55
+      : characterIndex === 0 ? 320 : 85;
+    window.setTimeout(typeNextCharacter, delay);
+  }
+
+  window.setTimeout(typeNextCharacter, 1800);
+}
+
 function renderProject(project) {
   const featureItems = project.features.map((feature) => `<li>${feature}</li>`).join("");
   const stackItems = project.stack.map((item) => `<span>${item}</span>`).join("");
@@ -251,6 +285,23 @@ if (supportsIntersectionObserver) {
 }
 
 if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+  const heroObject = document.querySelector(".hero-object");
+
+  if (heroObject && !reducedMotion) {
+    heroObject.addEventListener("pointermove", (event) => {
+      const bounds = heroObject.getBoundingClientRect();
+      const horizontal = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const vertical = (event.clientY - bounds.top) / bounds.height - 0.5;
+      heroObject.style.setProperty("--tilt-x", `${-vertical * 10}deg`);
+      heroObject.style.setProperty("--tilt-y", `${horizontal * 10}deg`);
+    });
+
+    heroObject.addEventListener("pointerleave", () => {
+      heroObject.style.setProperty("--tilt-x", "0deg");
+      heroObject.style.setProperty("--tilt-y", "0deg");
+    });
+  }
+
   document.querySelectorAll(".spotlight-card").forEach((card) => {
     card.addEventListener("pointermove", (event) => {
       const bounds = card.getBoundingClientRect();
