@@ -11,8 +11,11 @@ const projectDetails = {
       "Responsive design for the website."
     ],
     highlight: "The original portfolio entry describes a professional website centered on coding classes and enrollment.",
-    stack: [],
-    links: [{ label: "View Project", href: "404.html" }]
+    stack: ["HTML5", "CSS3", "JavaScript"],
+    links: [
+      { label: "Live site", href: "https://singheedarsh.github.io/GLCodingClass/", external: true },
+      { label: "Source code", href: "https://github.com/singheedarsh/GLCodingClass", external: true }
+    ]
   },
   restaurant: {
     index: "02",
@@ -26,9 +29,10 @@ const projectDetails = {
       "A modern, responsive design."
     ],
     highlight: "The original description focuses on helping visitors browse the menu and find the restaurant.",
-    stack: [],
+    stack: ["HTML5", "CSS3", "JavaScript"],
     links: [
-      { label: "View Project", href: "https://singheedarsh.github.io/Indian-Binger/", external: true }
+      { label: "Live site", href: "https://singheedarsh.github.io/Indian-Binger/", external: true },
+      { label: "Source code", href: "https://github.com/singheedarsh/Indian-Binger", external: true }
     ]
   },
   portfolio: {
@@ -44,23 +48,64 @@ const projectDetails = {
     ],
     highlight: "The original description calls out this portfolio itself, its web stack, animations, and responsive design.",
     stack: ["HTML", "CSS", "JavaScript"],
-    links: [{ label: "View Project", href: "#" }]
+    links: [
+      { label: "Live site", href: "https://singheedarsh.github.io/DarshPersonalPortfolio/", external: true },
+      { label: "Source code", href: "https://github.com/singheedarsh/DarshPersonalPortfolio", external: true }
+    ]
   },
   cricket: {
     index: "04",
     category: "SPORTS",
     title: "Cricket Website",
     summary: "Developed an interactive cricket website featuring live scoreboards, player profiles, match schedules, and responsive scorecards. Includes team pages and recent match highlights",
-    status: "Original portfolio project",
+    status: "Original project · Archived source",
     features: [
       "Live scoreboards and match schedules.",
       "Player profiles and team pages.",
       "Responsive scorecards.",
       "Recent match highlights."
     ],
-    highlight: "The original entry brings live match information, teams, players, and recent highlights together in one cricket website.",
-    stack: [],
-    links: [{ label: "View Project", href: "404.html" }]
+    highlight: "The original cricket site is preserved in the account's learning-project archive; its source includes pages for rules, players, matches, and a gallery.",
+    stack: ["HTML5", "CSS3"],
+    links: [
+      { label: "Source folder", href: "https://github.com/singheedarsh/all-coding-files/tree/main/HTML-Learning/CricketWebsiteF", external: true }
+    ]
+  },
+  "math-explainer": {
+    index: "05",
+    category: "AI / EDTECH",
+    title: "Math Explainer",
+    summary: "Turns a typed or photographed math problem into a narrated, captioned whiteboard lesson through a GitHub Actions workflow.",
+    status: "Recent build · workflow-based",
+    features: [
+      "Accepts a typed problem or a photo that can be transcribed with OCR.",
+      "Creates step-by-step lesson content and verifies proposed answers with SymPy.",
+      "Renders narrated whiteboard video with captions using Manim, Edge TTS, and FFmpeg.",
+      "Runs the heavy rendering workflow in GitHub Actions."
+    ],
+    highlight: "Rendering requires a configured Gemini secret and a fine-grained GitHub token; the hosted page is the workflow interface.",
+    stack: ["HTML", "CSS", "JavaScript", "Python", "Gemini", "SymPy", "Manim", "Edge TTS", "FFmpeg", "GitHub Actions"],
+    links: [
+      { label: "Open interface", href: "https://singheedarsh.github.io/mathos/", external: true },
+      { label: "Source code", href: "https://github.com/singheedarsh/mathos", external: true }
+    ]
+  },
+  airbound: {
+    index: "06",
+    category: "TRAVEL TOOL",
+    title: "Airbound",
+    summary: "A Ryanair-only Dublin fare finder that filters return trips by date, weekdays, length, and excluded airports.",
+    status: "Prototype · serverless API required",
+    features: [
+      "Filters returned fares by date window, travel weekdays, trip length, and excluded airports.",
+      "Sorts trips by full return fare and shows the returned fare data without invented fallback prices.",
+      "Uses a serverless endpoint for live searches, with Netlify and Vercel configurations in the repository."
+    ],
+    highlight: "The GitHub Pages deployment is static; live fare search needs the serverless endpoint configured on Netlify or Vercel.",
+    stack: ["HTML", "CSS", "JavaScript", "Node.js", "Netlify Functions", "Vercel Functions"],
+    links: [
+      { label: "Source code", href: "https://github.com/singheedarsh/Trips", external: true }
+    ]
   }
 };
 
